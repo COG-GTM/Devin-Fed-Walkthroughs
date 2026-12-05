@@ -37,11 +37,12 @@ Engineers evaluating Devin Desktop + CLI — especially those working in JavaScr
 ## Prerequisites
 
 - **Git** — to clone Open MCT.
-- **[nvm](https://github.com/nvm-sh/nvm)** — the quick start uses it to install **Node.js ≥ 24.14.1**, the exact version Open MCT pins in its `.nvmrc`. nvm is not preinstalled on most machines; install it with its official script, then open a new terminal so the `nvm` command is available:
+- **[nvm](https://github.com/nvm-sh/nvm)** — the quick start uses it to install **Node.js ≥ 24.14.1**, the exact version Open MCT pins in its `.nvmrc`. nvm is not preinstalled on most machines; on macOS, Linux or WSL, install it with its official script (needs `curl`), then open a new terminal so the `nvm` command is available:
   ```bash
   curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
   ```
-  Already have Node.js 24.14.1 or newer? Skip nvm and the `nvm install` step below.
+  If `nvm` is still not found (for example on a new macOS account with no `~/.zshrc`), follow the installer's printed instructions or nvm's [install notes](https://github.com/nvm-sh/nvm#installing-and-updating).
+  Already have Node.js 24.14.1 or newer, or on native Windows (install Node.js 24.14.1+ from [nodejs.org](https://nodejs.org/))? Skip nvm and the `nvm install` step below.
 - **Devin Desktop and/or the Devin CLI** — install instructions are in Part 0 of the walkthrough.
   - FedRAMP users: <https://windsurf.fedstart.com/install/cli>
   - Everyone else: see the [CLI quickstart](https://docs.devin.ai).
