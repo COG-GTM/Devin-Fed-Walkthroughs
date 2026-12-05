@@ -36,7 +36,12 @@ Engineers evaluating Devin Desktop + CLI — especially those working in JavaScr
 
 ## Prerequisites
 
-- **Node.js ≥ 24.14.1** — Open MCT pins the exact version in its `.nvmrc`, so `nvm install` picks it up automatically.
+- **Git** — to clone Open MCT.
+- **[nvm](https://github.com/nvm-sh/nvm)** — the quick start uses it to install **Node.js ≥ 24.14.1**, the exact version Open MCT pins in its `.nvmrc`. nvm is not preinstalled on most machines; install it with its official script, then open a new terminal so the `nvm` command is available:
+  ```bash
+  curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
+  ```
+  Already have Node.js 24.14.1 or newer? Skip nvm and the `nvm install` step below.
 - **Devin Desktop and/or the Devin CLI** — install instructions are in Part 0 of the walkthrough.
   - FedRAMP users: <https://windsurf.fedstart.com/install/cli>
   - Everyone else: see the [CLI quickstart](https://docs.devin.ai).
@@ -48,8 +53,8 @@ Engineers evaluating Devin Desktop + CLI — especially those working in JavaScr
 git clone https://github.com/nasa/openmct.git
 cd openmct
 
-# 2. Use the pinned Node version, install, and run
-nvm install
+# 2. Use the pinned Node version (needs nvm, see Prerequisites), install, and run
+nvm install      # reads .nvmrc and installs/switches to Node 24.14.1
 npm install
 npm start        # dev server at http://localhost:8080/
 ```
